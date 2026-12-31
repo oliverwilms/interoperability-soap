@@ -2119,7 +2119,7 @@ Method LogInputHTTPHeaders() [ Internal, ServerOnly = 1 ]
 /// This method is for internal use only. You should not make direct
 /// use of it within your applications. There is no guarantee made about either
 /// the behavior or future operation of this property.		
-Method LogOutputHTTPHeaders() [ Internal, ServerOnly = 1 ]
+ClassMethod LogOutputHTTPHeaders() [ Internal, ServerOnly = 1 ]
 {
 	Set ^DCSOAP($I(^DCSOAP))="WebService: "_"LogOutputHTTPHeaders()"
 	// Nothing to do if no %response object
