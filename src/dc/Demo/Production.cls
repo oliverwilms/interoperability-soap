@@ -12,6 +12,8 @@ XData ProductionDefinition
   </Item>
   <Item Name="SOAP Generic Operation" Category="" ClassName="EnsLib.SOAP.GenericOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
   </Item>
+  <Item Name="dc.soap.SOAPService" Category="" ClassName="dc.soap.SOAPService" PoolSize="0" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+  </Item>
 </Production>
 }
 
